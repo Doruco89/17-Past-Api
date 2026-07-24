@@ -19,3 +19,7 @@ def read_root(request: Request):
 @app.get("/signup")
 def read_signup(request: Request):
     return templates.TemplateResponse(request, "signup.html")
+
+@app.get("/companyinfo")
+def read_companyinfo(request: Request):
+    return templates.TemplateResponse(request, "companyinfo.html")
